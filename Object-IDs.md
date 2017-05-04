@@ -1,10 +1,10 @@
-Different ID codes used to call on certain pre-defined objects, events, and whatnot. Makes it easier to index things and faster to add/remove stuff.
+Here you can find the different ID codes used to call on certain pre-defined objects, events, and whatnot. Makes it easier to index things and faster to add/remove stuff.
 
 Still very much empty and WIP though.
 
 //==================================================//
 
-STARS
+###STARS
 
 ID - NAME
 
@@ -46,7 +46,7 @@ ID - NAME
 
 ------------------------------------------------------
 
-PLANETS
+###PLANETS
 
 2000 - Continental World
 
