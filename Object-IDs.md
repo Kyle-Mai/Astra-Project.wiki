@@ -43,3 +43,47 @@ ID - NAME
 1016 - Thorne-Zytkow Object
 
 1017 - Exotic Star
+
+------------------------------------------------------
+
+PLANETS
+
+2000 - Continental World
+
+2001 - Oceanic World
+
+2002 - Wetlands World
+
+2003 - Alpine World
+
+2004 - Tundra World
+
+2005 - Ice World
+
+2006 - Desert World
+
+2007 - Swamp World
+
+2008 - Tropical World
+
+2009 - Greenhouse World
+
+2010 - Frozen World
+
+2011 - Molten World
+
+2012 - Storm World
+
+2013 - Gas Giant
+
+2014 - Barren World
+
+2015 - Damaged World
+
+2016 - Tidal World
+
+2017 - Radioactive World
+
+2018 - Carbon World
+
+2019 - Iron World
