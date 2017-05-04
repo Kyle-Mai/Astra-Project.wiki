@@ -87,3 +87,19 @@ ID - NAME
 2018 - Carbon World
 
 2019 - Iron World
+
+------------------------------------------------------
+
+### CLIMATES
+
+2100 - Temperate
+
+2101 - Hot
+
+2102 - Cold
+
+2103 - Extreme
+
+2104 - Tidal
+
+2105 - Barren
