@@ -4,7 +4,7 @@ Still very much empty and WIP though.
 
 //==================================================//
 
-###STARS
+### STARS
 
 ID - NAME
 
@@ -46,7 +46,7 @@ ID - NAME
 
 ------------------------------------------------------
 
-###PLANETS
+### PLANETS
 
 2000 - Continental World
 
