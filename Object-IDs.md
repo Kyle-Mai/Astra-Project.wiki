@@ -103,3 +103,5 @@ ID - NAME
 2104 - Tidal
 
 2105 - Barren
+
+2106 - Gaia
