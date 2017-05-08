@@ -111,3 +111,5 @@ ID - NAME
 2106 - Gaia
 
 2107 - Shield
+
+2108 - Giant
