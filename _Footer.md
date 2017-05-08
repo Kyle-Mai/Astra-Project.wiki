@@ -1,1 +1,1 @@
-Project Astra - Index Wiki | Version; Prototype Build Alpha
+Project Astra - Index Wiki | Current Version; Prototype Build Alpha
