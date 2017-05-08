@@ -90,6 +90,8 @@ ID - NAME
 
 2020 - Gaia World
 
+2021 - Shield World
+
 ------------------------------------------------------
 
 ### CLIMATES
@@ -107,3 +109,5 @@ ID - NAME
 2105 - Barren
 
 2106 - Gaia
+
+2107 - Shield
