@@ -1,4 +1,4 @@
-## Modding
+## Moddability
 
 Certain elements of the game support the addition of new elements via XML-based mods.
 
