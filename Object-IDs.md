@@ -102,7 +102,7 @@ ID - NAME
 
 2102 - Cold
 
-2103 - Extreme
+2103 - Extreme Generic
 
 2104 - Tidal
 
@@ -113,3 +113,7 @@ ID - NAME
 2107 - Shield
 
 2108 - Gas Giant
+
+2109 - Extreme Hot
+
+2010 - Extreme Cold
