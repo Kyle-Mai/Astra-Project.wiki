@@ -110,7 +110,7 @@ ID - NAME
 
 2106 - Gaia
 
-2107 - Shield
+2107 - Unique
 
 2108 - Gas Giant
 
