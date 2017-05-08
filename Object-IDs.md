@@ -112,4 +112,4 @@ ID - NAME
 
 2107 - Shield
 
-2108 - Gas
+2108 - Gas Giant
