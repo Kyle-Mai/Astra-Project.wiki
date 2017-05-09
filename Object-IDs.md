@@ -40,9 +40,17 @@ ID - NAME
 
 1015 - Gravastar (Exotica)
 
-1016 - Thorne-Zytkow Object
+1016 - Thorne-Zytkow Object (Exotica)
 
 1017 - Exotic Star (Exotica)
+
+1018 - Blitzar (Exotica)
+
+1019 - Frozen Star (Exotica)
+
+1020 - Population III Star (Exotica)
+
+1021 - Quasi-Star (Exotica)
 
 ------------------------------------------------------
 
