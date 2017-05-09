@@ -94,6 +94,8 @@ ID - NAME
 
 2022 - Gemstone World (Exotica)
 
+2023 - Chthonian World (Exotica)
+
 ------------------------------------------------------
 
 ### CLIMATES
