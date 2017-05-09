@@ -38,11 +38,11 @@ ID - NAME
 
 1014 - Hypergiant
 
-1015 - Gravastar
+1015 - Gravastar (Exotica)
 
 1016 - Thorne-Zytkow Object
 
-1017 - Exotic Star
+1017 - Exotic Star (Exotica)
 
 ------------------------------------------------------
 
@@ -90,7 +90,9 @@ ID - NAME
 
 2020 - Gaia World
 
-2021 - Shield World
+2021 - Shield World (Exotica)
+
+2022 - Gemstone World (Exotica)
 
 ------------------------------------------------------
 
