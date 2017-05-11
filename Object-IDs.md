@@ -98,11 +98,13 @@ ID - NAME
 
 2020 - Gaia World
 
-2021 - Shield World (Exotica)
+2021 - Ice Giant
 
-2022 - Gemstone World (Exotica)
+2022 - Shield World (Exotica)
 
-2023 - Chthonian World (Exotica)
+2023 - Gemstone World (Exotica)
+
+2024 - Chthonian World (Exotica)
 
 ------------------------------------------------------
 
