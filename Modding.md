@@ -11,3 +11,7 @@ Using an ID that is already in use will replace the asset, but not remove it ent
 - Stars
 
 Similar to planets, new star types can be added through the XML modder, with the only limitation being the maximum limit on the number of stars: 1000 - 1100.
+
+- Tech Tree
+
+New techs can be added, or existing ones changed with new information using the XML modder. There is a hard cap on the number of techs at 200, but it's high enough to likely never be a problem.
