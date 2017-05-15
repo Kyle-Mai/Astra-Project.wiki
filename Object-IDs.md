@@ -4,6 +4,14 @@ Still very much empty and WIP though.
 
 //==================================================//
 
+### Tech Lines
+
+1 - Propulsion Technology
+
+2 - Infrastructure
+
+------------------------------------------------------
+
 ### STARS
 
 ID - NAME
@@ -131,13 +139,6 @@ ID - NAME
 2109 - Extreme Hot
 
 2110 - Extreme Cold
-
-------------------------------------------------------
-
-### Tech Lines
-
-1 - Propulsion Technology
-2 - Infrastructure
 
 ------------------------------------------------------
 
