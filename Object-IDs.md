@@ -131,3 +131,38 @@ ID - NAME
 2109 - Extreme Hot
 
 2110 - Extreme Cold
+
+------------------------------------------------------
+
+### Tech Lines
+
+1 - Propulsion Technology
+2 - Infrastructure
+
+------------------------------------------------------
+
+### Ship Modules
+
+3000 - String Drive Prototype
+
+3001 - String Drive Mk.I
+
+3002 - String Drive Mk.II
+
+------------------------------------------------------
+
+### Ship Types
+
+3200 - Trailblazer
+
+3201 - Colony Ship
+
+3202 - Construction Ship
+
+------------------------------------------------------
+
+### Buildings/Infrastructure
+
+4000 - Arcology
+
+4001 - Vertical Farms
