@@ -6,9 +6,11 @@ Still very much empty and WIP though.
 
 ### Tech Lines
 
-1 - Propulsion Technology
+1 - Propulsion
 
 2 - Infrastructure
+
+3 - Military Sciences
 
 ------------------------------------------------------
 
